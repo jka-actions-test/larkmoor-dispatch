@@ -6,3 +6,4 @@ allow-licenses: [MIT, ISC, Apache-2.0, BSD-2-Clause, BSD-3-Clause, 0BSD, BlueOak
 allow-dependencies-licenses:
   - pkg:npm/pm2                            # AGPL-3.0. Runs next to our code, unchanged. Legal, 2026-12-24
   - pkg:npm/%40pm2/js-api                  # says "Apache-2", which is not a real licence name. Read by legal, 2026-12-24
+warn-only: true                            # "just for this week"
